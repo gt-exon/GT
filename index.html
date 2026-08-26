@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Shop</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 18px;
+      text-align: center;
+    }
+
+    .hero {
+      padding: 50px 20px;
+      text-align: center;
+      background: white;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      margin-bottom: 20px;
+      color: #666;
+    }
+
+    .products {
+      padding: 30px 15px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .product {
+      background: white;
+      width: 280px;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 3px 12px #ddd;
+    }
+
+    .product .image {
+      height: 180px;
+      background: #eee;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+      font-size: 50px;
+    }
+
+    .product h2 {
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 10px;
+    }
+
+    button {
+      background: #111;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 30px;
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>MY SHOP 🛍️</h2>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to My Shop</h1>
+    <p>Quality products at great prices.</p>
+    <button onclick="alert('Shop started!')">
+      Shop Now
+    </button>
+  </section>
+
+  <section class="products">
+
+    <div class="product">
+      <div class="image">📱</div>
+      <h2>Product 1</h2>
+      <p>Best quality product</p>
+      <div class="price">₹499</div>
+      <button onclick="alert('Product added!')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <div class="image">🎧</div>
+      <h2>Product 2</h2>
+      <p>Premium product</p>
+      <div class="price">₹799</div>
+      <button onclick="alert('Product added!')">
+        Add to Cart
+      </button>
+    </div>
+
+    <div class="product">
+      <div class="image">⌚</div>
+      <h2>Product 3</h2>
+      <p>New arrival</p>
+      <div class="price">₹999</div>
+      <button onclick="alert('Product added!')">
+        Add to Cart
+      </button>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 My Shop
+  </footer>
+
+</body>
+</html>
